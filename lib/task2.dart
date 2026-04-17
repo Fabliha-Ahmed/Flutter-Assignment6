@@ -5,17 +5,27 @@ class Task2Home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Text Style"),
-        backgroundColor: Colors.blue,
+        title: Text("Task 2"),
       ),
-      body: Center(
-        child: Text(
-          "I'm gonna make him an offer he can't refuse. - The GodFather",
-          style: TextStyle(
-            fontSize: 24,
-            color: Color(0xff075df2),
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            "Hard work matters",
+            style: TextStyle(
+              fontSize: 18,
+              color: Colors.blue,
+            ),
           ),
-        ),
+          SizedBox(height: 15),
+          Text(
+            "Stay focused",
+            style: TextStyle(
+              fontSize: 18,
+              color: Colors.black,
+            ),
+          ),
+        ],
       ),
     );
   }
